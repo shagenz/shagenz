@@ -1,25 +1,8 @@
-<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+<main class="wp-block-group fritz-main" style="padding-right:3vw;padding-left:3vw;padding-bottom:5vw">
 
-<!-- wp:group {"tagName":"main","className":"sh-main"} -->
-<main class="wp-block-group sh-main">
-	<!-- wp:query {"queryId":1,"query":{"perPage":100,"pages":0,"offset":0,"postType":"post","order":"asc","orderBy":"menu_order","inherit":false}} -->
 	<div class="wp-block-query">
-		<!-- wp:post-template {"className":"sh-thumb-grid","layout":{"type":"grid","columnCount":4}} -->
-			<!-- wp:group {"className":"sh-thumb","layout":{"type":"default"}} -->
-			<div class="wp-block-group sh-thumb">
-				<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"1"} /-->
-			</div>
-			<!-- /wp:group -->
-		<!-- /wp:post-template -->
 
-		<!-- wp:query-no-results -->
-			<!-- wp:paragraph {"align":"center"} -->
-			<p class="has-text-align-center">Noch keine Beiträge vorhanden.</p>
-			<!-- /wp:paragraph -->
-		<!-- /wp:query-no-results -->
+		<article class="wp-block-group fritz-masonry-item">
+		</article>
 	</div>
-	<!-- /wp:query -->
 </main>
-<!-- /wp:group -->
-
-<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->
